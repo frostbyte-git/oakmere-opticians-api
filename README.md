@@ -32,4 +32,4 @@ holds to - they are assumed, not repeated, in each module.
 Everything is JSON. Creating a resource answers `201` with the row it created, a read
 answers `200`, a bad body answers `400`, something missing answers `404`, and a
 rule broken answers `409`. Lists come back as `{ "items": [...] }` and take
-`limit` and `offset`; unknown query keys are refused rather than ignored.
+`limit` and `offset`; unknown query keys are refused rather than ignored on validated list routes. The API-key list returns all keys without pagination. Revoking a key returns the updated record with status `200`.
