@@ -29,7 +29,7 @@ holds to - they are assumed, not repeated, in each module.
 
 ## The shape of a request
 
-Everything is JSON. A write answers `201` with the row it created, a read
+Everything is JSON. Creating a resource answers `201` with the row it created, a read
 answers `200`, a bad body answers `400`, something missing answers `404`, and a
 rule broken answers `409`. Lists come back as `{ "items": [...] }` and take
 `limit` and `offset`; unknown query keys are refused rather than ignored.
